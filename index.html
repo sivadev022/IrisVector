@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="IrisVector — a modern machine-learning health intelligence experience."
+  />
+  <title>IrisVector — Health Intelligence</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+    .hero-image {
+      position: relative;
+      overflow: hidden;
+      background: #000;
+    }
+
+    .hero-image > img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: contain;
+      object-position: center;
+    }
+
+    .card-image {
+      width: 100%;
+      aspect-ratio: 3 / 2;
+      height: auto;
+      overflow: hidden;
+      background: #f4f2ef;
+      position: relative;
+    }
+
+    .card-image img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: contain;
+      object-position: center;
+    }
+
+    .editorial-image,
+    .about-image {
+      position: relative;
+      overflow: hidden;
+      background: #000;
+    }
+
+    .editorial-image img,
+    .about-image img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: contain;
+      object-position: center;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .hero-image-caption {
+      position: absolute;
+      z-index: 2;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="page-loader" aria-hidden="true">
+    <span>IrisVector</span>
+  </div>
+
+  <header class="site-header" id="top">
+
+    <a class="brand" href="#home" aria-label="IrisVector home">
+
+      <span class="brand-logo" aria-hidden="true">
+
+        <svg
+          viewBox="0 0 64 64"
+          xmlns="http://www.w3.org/2000/svg"
+          role="img"
+          aria-label="IrisVector logo"
+        >
+
+          <defs>
+            <linearGradient
+              id="irisGradient"
+              x1="8"
+              y1="8"
+              x2="56"
+              y2="56"
+            >
+              <stop offset="0%" stop-color="#B4121B"/>
+              <stop offset="100%" stop-color="#000000"/>
+            </linearGradient>
+          </defs>
+
+          <circle
+            cx="32"
+            cy="32"
+            r="27"
+            fill="none"
+            stroke="url(#irisGradient)"
+            stroke-width="4"
+          />
+
+          <path
+            d="M32 9
+            C38 18 44 22 55 24
+            C46 28 42 34 41 44
+            C35 38 29 36 20 37
+            C24 29 24 23 19 16
+            C25 18 29 16 32 9Z"
+            fill="none"
+            stroke="#B4121B"
+            stroke-width="2.5"
+            stroke-linejoin="round"
+          />
+
+          <circle cx="32" cy="30" r="9" fill="#000000"/>
+          <circle cx="32" cy="30" r="4" fill="#B4121B"/>
+
+          <circle cx="15" cy="21" r="2.5" fill="#B4121B"/>
+          <circle cx="49" cy="19" r="2.5" fill="#000000"/>
+          <circle cx="51" cy="43" r="2.5" fill="#B4121B"/>
+          <circle cx="18" cy="45" r="2.5" fill="#000000"/>
+
+        </svg>
+
+      </span>
+
+      <span>IrisVector</span>
+
+    </a>
+
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <a href="#discover">Discover</a>
+      <a href="#conditions">Conditions</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#about">About</a>
+    </nav>
+
+    <a class="header-cta" href="#assessment">
+      Start assessment <span>↗</span>
+    </a>
+
+    <button
+      class="menu-toggle"
+      type="button"
+      aria-label="Open menu"
+      aria-expanded="false"
+    >
+      <span></span>
+      <span></span>
+    </button>
+
+  </header>
+
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="#discover">Discover</a>
+    <a href="#conditions">Conditions</a>
+    <a href="#how-it-works">How it works</a>
+    <a href="#about">About</a>
+    <a class="mobile-cta" href="#assessment">
+      Start assessment ↗
+    </a>
+  </div>
+
+  <main>
+
+    <section class="hero" id="home">
+
+      <div class="hero-image">
+
+        <img
+          src="assets/hero.png"
+          alt="Health intelligence"
+        />
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-image-caption">
+          <!-- <span>Machine learning</span>
+          <span>Human understanding</span> -->
+        </div>
+
+      </div>
+
+      <div class="hero-content">
+
+        <p class="eyebrow">
+          01 — HEALTH INTELLIGENCE
+        </p>
+
+        <h1>
+          Understand health.<br>
+          <em>See the signal.</em>
+        </h1>
+
+        <p class="hero-lead">
+          IrisVector brings machine learning and clear communication together
+          to help people explore health risk patterns through a calm,
+          guided digital experience.
+        </p>
+
+        <div class="hero-actions">
+
+          <a class="button button-dark" href="#conditions">
+            Explore IrisVector <span>↗</span>
+          </a>
+
+          <a class="text-link" href="#how-it-works">
+            How it works <span>↓</span>
+          </a>
+
+        </div>
+
+      </div>
+
+      <div class="hero-scroll">
+        SCROLL TO EXPLORE <span>↓</span>
+      </div>
+
+    </section>
+
+    <section class="intro section-pad" id="discover">
+
+      <div class="section-label">
+        02 — DISCOVER
+      </div>
+
+      <div class="intro-grid">
+
+        <div>
+
+          <p class="eyebrow">
+            A clearer way to explore data
+          </p>
+
+          <h2>
+            Technology should feel <em>human.</em>
+          </h2>
+
+        </div>
+
+        <div class="intro-copy">
+
+          <p>
+            IrisVector is designed around a simple idea:
+            complex machine-learning systems can be presented
+            in a way that is readable, thoughtful and easy to navigate.
+          </p>
+
+          <a class="text-link dark-link" href="#conditions">
+            Explore health areas <span>↗</span>
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="editorial section-pad">
+
+      <div class="editorial-image">
+
+        <img
+          src="assets/hero01.png"
+          alt="IrisVector health intelligence"
+        />
+
+      </div>
+
+      <div class="editorial-copy">
+
+        <p class="eyebrow">
+          Explore the system
+        </p>
+
+        <h2>
+          Six areas.<br>
+          <em>One experience.</em>
+        </h2>
+
+        <p>
+          Explore the conditions supported by the current IrisVector
+          machine-learning system. Each area has its own inputs,
+          model and prediction workflow.
+        </p>
+
+        <a class="button button-outline" href="#conditions">
+          View all conditions <span>↗</span>
+        </a>
+
+      </div>
+
+    </section>
+
+    <section class="conditions section-pad" id="conditions">
+
+      <div class="section-heading">
+
+        <div>
+
+          <div class="section-label">
+            03 — HEALTH AREAS
+          </div>
+
+          <h2>
+            Choose where to <em>begin.</em>
+          </h2>
+
+        </div>
+
+        <p>
+          Explore an assessment area and continue to the guided
+          prediction experience.
+        </p>
+
+      </div>
+
+      <div class="condition-grid">
+
+        <article
+          class="condition-card featured"
+          data-condition="Diabetes"
+        >
+
+          <div class="card-image">
+
+            <img
+              src="assets/diabetes.png"
+              alt="Diabetes"
+            />
+
+          </div>
+
+          <div class="card-body">
+
+            <span>01</span>
+
+            <h3>
+              Diabetes
+            </h3>
+
+            <p>
+              Explore metabolic health signals and a model-generated
+              risk pattern.
+            </p>
+
+            <a href="#assessment" class="card-link">
+              Explore <span>↗</span>
+            </a>
+
+          </div>
+
+        </article>
+
+        <article
+          class="condition-card"
+          data-condition="Heart Disease"
+        >
+
+          <div class="card-image">
+
+            <img
+              src="assets/heart.png"
+              alt="Heart Disease"
+            />
+
+          </div>
+
+          <div class="card-body">
+
+            <span>02</span>
+
+            <h3>
+              Heart Disease
+            </h3>
+
+            <p>
+              Review cardiovascular measurements through the
+              IrisVector workflow.
+            </p>
+
+            <a href="#assessment" class="card-link">
+              Explore <span>↗</span>
+            </a>
+
+          </div>
+
+        </article>
+
+        <article
+          class="condition-card"
+          data-condition="Parkinson's Disease"
+        >
+
+          <div class="card-image">
+
+            <img
+              src="assets/parkinson.png"
+              alt="Parkinson's Disease"
+            />
+
+          </div>
+
+          <div class="card-body">
+
+            <span>03</span>
+
+            <h3>
+              Parkinson's
+            </h3>
+
+            <p>
+              Explore voice-related measurements and a model-based signal.
+            </p>
+
+            <a href="#assessment" class="card-link">
+              Explore <span>↗</span>
+            </a>
+
+          </div>
+
+        </article>
+
+        <article
+          class="condition-card"
+          data-condition="Liver Disease"
+        >
+
+          <div class="card-image">
+
+            <img
+              src="assets/liver.png"
+              alt="Liver Disease"
+            />
+
+          </div>
+
+          <div class="card-body">
+
+            <span>04</span>
+
+            <h3>
+              Liver Disease
+            </h3>
+
+            <p>
+              Explore laboratory patterns associated with liver health.
+            </p>
+
+            <a href="#assessment" class="card-link">
+              Explore <span>↗</span>
+            </a>
+
+          </div>
+
+        </article>
+
+        <article
+          class="condition-card"
+          data-condition="Chronic Kidney Disease"
+        >
+
+          <div class="card-image">
+
+            <img
+              src="assets/kidney.png"
+              alt="Kidney Disease"
+            />
+
+          </div>
+
+          <div class="card-body">
+
+            <span>05</span>
+
+            <h3>
+              Kidney Disease
+            </h3>
+
+            <p>
+              Explore kidney-related clinical measurements and
+              risk patterns.
+            </p>
+
+            <a href="#assessment" class="card-link">
+              Explore <span>↗</span>
+            </a>
+
+          </div>
+
+        </article>
+
+        <article
+          class="condition-card"
+          data-condition="Breast Cancer"
+        >
+
+          <div class="card-image">
+
+            <img
+              src="assets/cancer.png"
+              alt="Breast Cancer"
+            />
+
+          </div>
+
+          <div class="card-body">
+
+            <span>06</span>
+
+            <h3>
+              Breast Cancer
+            </h3>
+
+            <p>
+              Explore tissue measurement patterns through the
+              current model.
+            </p>
+
+            <a href="#assessment" class="card-link">
+              Explore <span>↗</span>
+            </a>
+
+          </div>
+
+        </article>
+
+      </div>
+
+    </section>
+
+    <section class="dark-feature" id="how-it-works">
+
+      <div class="dark-feature-inner">
+
+        <div class="section-label light-label">
+          04 — HOW IT WORKS
+        </div>
+
+        <div class="dark-feature-heading">
+
+          <h2>
+            From information<br>
+            to <em>insight.</em>
+          </h2>
+
+          <p>
+            The future API will connect this experience to the existing
+            IrisVector models without changing the interface.
+          </p>
+
+        </div>
+
+        <div class="steps">
+
+          <article>
+            <span>01</span>
+            <h3>Choose</h3>
+            <p>
+              Select the health area you want to explore.
+            </p>
+          </article>
+
+          <article>
+            <span>02</span>
+            <h3>Enter</h3>
+            <p>
+              Provide the measurements requested by the selected model.
+            </p>
+          </article>
+
+          <article>
+            <span>03</span>
+            <h3>Analyze</h3>
+            <p>
+              Your data will be sent securely to the ML API for processing.
+            </p>
+          </article>
+
+          <article>
+            <span>04</span>
+            <h3>Review</h3>
+            <p>
+              Receive a clear prediction and supporting model information.
+            </p>
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="assessment section-pad" id="assessment">
+
+      <div class="assessment-grid">
+
+        <aside class="assessment-copy">
+
+          <div class="section-label">
+            05 — ASSESSMENT
+          </div>
+
+          <h2>
+            Your health.<br>
+            <em>Your data.</em>
+          </h2>
+
+          <p class="assessment-text">
+            Enter your basic details, choose a health area, and provide the
+            requested measurements.
+          </p>
+
+          <div class="assessment-steps">
+
+            <article>
+              <span>01</span>
+              <div>
+                <strong>Your details</strong>
+                <p>Enter your name and age.</p>
+              </div>
+            </article>
+
+            <article>
+              <span>02</span>
+              <div>
+                <strong>Choose a health area</strong>
+                <p>Select the condition you want to explore.</p>
+              </div>
+            </article>
+
+            <article>
+              <span>03</span>
+              <div>
+                <strong>Enter your values</strong>
+                <p>Provide the measurements requested by the selected model.</p>
+              </div>
+            </article>
+
+          </div>
+
+        </aside>
+
+        <form class="assessment-form" id="assessmentForm" novalidate>
+
+          <div class="form-top">
+            <div>
+              <span class="form-kicker">IRISVECTOR ASSESSMENT</span>
+              <h3>Begin your assessment</h3>
+              <p class="form-intro">
+                Enter your details and provide the requested measurements.
+              </p>
+            </div>
+
+            <span class="form-step" id="formStep">STEP 1</span>
+          </div>
+
+          <div class="assessment-main">
+
+              <section class="form-block">
+
+                <div class="block-heading">
+                  <span>01</span>
+
+                  <div>
+                    <h4>Your details</h4>
+                    <p>Please enter your basic information.</p>
+                  </div>
+                </div>
+
+                <div class="personal-fields">
+
+                  <label class="form-field">
+                    <span class="field-label">
+                      Full name <b>*</b>
+                    </span>
+
+                    <input
+                      type="text"
+                      id="nameInput"
+                      name="name"
+                      placeholder="Enter your full name"
+                      autocomplete="name"
+                      maxlength="100"
+                      required
+                      aria-describedby="nameError"
+                    />
+
+                    <span class="field-error" id="nameError" aria-live="polite"></span>
+                  </label>
+
+                  <label class="form-field age-field">
+                    <span class="field-label">
+                      Age <b>*</b>
+                    </span>
+
+                    <input
+                      type="number"
+                      id="ageInput"
+                      name="age"
+                      min="1"
+                      max="120"
+                      step="1"
+                      placeholder="Enter your age"
+                      required
+                      inputmode="numeric"
+                      aria-describedby="ageError"
+                    />
+
+                    <span class="field-error" id="ageError" aria-live="polite"></span>
+                  </label>
+
+                </div>
+
+              </section>
+
+              <section class="form-block">
+
+                <div class="block-heading">
+                  <span>02</span>
+
+                  <div>
+                    <h4>Health area</h4>
+                    <p>Choose the health area you want to assess.</p>
+                  </div>
+                </div>
+
+                <label class="form-field">
+
+                  <span class="field-label">
+                    Health area <b>*</b>
+                  </span>
+
+                  <p class="field-help">
+                    Choose the health area you want to assess.
+                  </p>
+
+                  <select
+                    id="conditionSelect"
+                    name="condition"
+                    required
+                  >
+                    <option value="Diabetes">Diabetes</option>
+                    <option value="Heart Disease">Heart Disease</option>
+                    <option value="Parkinson's Disease">Parkinson's Disease</option>
+                    <option value="Liver Disease">Liver Disease</option>
+                    <option value="Chronic Kidney Disease">Chronic Kidney Disease</option>
+                    <option value="Breast Cancer">Breast Cancer</option>
+                  </select>
+
+                </label>
+
+              </section>
+
+              <section class="form-block clinical-block">
+
+                <div class="clinical-heading">
+
+                  <div class="block-heading">
+                    <span>03</span>
+
+                    <div>
+                      <h4>Clinical measurements</h4>
+                      <p>
+                        Enter the values requested for your selected health area.
+                      </p>
+                    </div>
+                  </div>
+
+                  <span class="input-count" id="inputCount">—</span>
+
+                </div>
+
+                <div id="dynamicFields" class="dynamic-fields"></div>
+
+              </section>
+
+              <div class="form-actions">
+
+                <button
+                  class="button button-dark full-button"
+                  id="predictButton"
+                  type="submit"
+                >
+                  Analyze assessment
+                  <span>→</span>
+                </button>
+
+                <button
+                  type="button"
+                  class="assessment-reset"
+                  id="resetAssessment"
+                >
+                  Reset fields
+                </button>
+
+              </div>
+
+              <p
+                class="form-status"
+                id="formStatus"
+                role="status"
+                aria-live="polite"
+              ></p>
+
+              <div
+                id="predictionResult"
+                class="prediction-result"
+                aria-live="polite"
+              ></div>
+
+          </div>
+
+        </form>
+
+      </div>
+
+    </section>
+
+    <section class="about section-pad" id="about">
+
+      <div class="about-image">
+
+        <img
+          src="assets/hero01.png"
+          alt="IrisVector"
+        />
+
+      </div>
+
+      <div class="about-copy">
+
+        <div class="section-label">
+          06 — ABOUT
+        </div>
+
+        <h2>
+          Built around<br>
+          <em>clarity.</em>
+        </h2>
+
+        <p>
+          IrisVector is a machine-learning health intelligence project
+          focused on turning model outputs into a cleaner,
+          more approachable experience.
+        </p>
+
+        <div class="about-meta">
+
+          <div>
+            <strong>06</strong>
+            <span>Health areas</span>
+          </div>
+
+          <div>
+            <strong>01</strong>
+            <span>Unified experience</span>
+          </div>
+
+          <div>
+            <strong>API</strong>
+            <span>Next phase</span>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+
+    <div class="footer-top">
+
+      <a class="brand footer-brand" href="#home">
+
+        <span class="brand-logo" aria-hidden="true">
+
+          <svg
+            viewBox="0 0 64 64"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+
+            <defs>
+
+              <linearGradient
+                id="footerIrisGradient"
+                x1="8"
+                y1="8"
+                x2="56"
+                y2="56"
+              >
+
+                <stop
+                  offset="0%"
+                  stop-color="#B4121B"
+                />
+
+                <stop
+                  offset="100%"
+                  stop-color="#000000"
+                />
+
+              </linearGradient>
+
+            </defs>
+
+            <circle
+              cx="32"
+              cy="32"
+              r="27"
+              fill="none"
+              stroke="url(#footerIrisGradient)"
+              stroke-width="4"
+            />
+
+            <path
+              d="M32 9
+              C38 18 44 22 55 24
+              C46 28 42 34 41 44
+              C35 38 29 36 20 37
+              C24 29 24 23 19 16
+              C25 18 29 16 32 9Z"
+              fill="none"
+              stroke="#B4121B"
+              stroke-width="2.5"
+              stroke-linejoin="round"
+            />
+
+            <circle
+              cx="32"
+              cy="30"
+              r="9"
+              fill="#000000"
+            />
+
+            <circle
+              cx="32"
+              cy="30"
+              r="4"
+              fill="#B4121B"
+            />
+
+            <circle
+              cx="15"
+              cy="21"
+              r="2.5"
+              fill="#B4121B"
+            />
+
+            <circle
+              cx="49"
+              cy="19"
+              r="2.5"
+              fill="#000000"
+            />
+
+            <circle
+              cx="51"
+              cy="43"
+              r="2.5"
+              fill="#B4121B"
+            />
+
+            <circle
+              cx="18"
+              cy="45"
+              r="2.5"
+              fill="#000000"
+            />
+
+          </svg>
+
+        </span>
+
+        <span>
+          IrisVector
+        </span>
+
+      </a>
+
+      <a
+        class="back-top"
+        href="#top"
+      >
+        Back to top ↑
+      </a>
+
+    </div>
+
+    <div class="footer-bottom">
+
+      <p>
+        © 2026 IrisVector Team &amp; SRK.
+        All rights reserved.
+      </p>
+
+      <p>
+        Machine learning · Health intelligence ·
+        Educational project
+      </p>
+
+    </div>
+
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
