@@ -1,7 +1,7 @@
 # 🩺 IrisVector
 
 <p align="center">
-  <img src="assets/hero.jpg" alt="IrisVector" width="100%" />
+  <img src="assets/hero.png" alt="IrisVector" width="100%" />
 </p>
 
 <h1 align="center">IrisVector</h1>
