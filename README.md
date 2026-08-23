@@ -290,6 +290,32 @@ http://127.0.0.1:5000
 
 ---
 
+# 📸 Screenshots
+
+## 🏠 Landing Page
+
+<p align="center">
+  <img src="assets/hero.png" alt="IrisVector Homepage" width="90%" />
+</p>
+
+## 🩸 Diabetes Prediction
+
+<p align="center">
+  <img src="assets/diabetes.png" alt="Diabetes Prediction" width="45%" />
+</p>
+
+## ❤️ Heart Disease Prediction
+
+<p align="center">
+  <img src="assets/heart.png" alt="Heart Disease Prediction" width="45%" />
+</p>
+
+## 🧠 Parkinson's Prediction
+
+<p align="center">
+  <img src="assets/parkinson.png" alt="Parkinson's Prediction" width="45%" />
+</p>
+
 ---
 
 # 📈 Future Improvements
